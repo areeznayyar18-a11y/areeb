@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg,#ff758c,#ff7eb3);
+    overflow: hidden;
+    position: relative;
+
+}
+.card{
+    width: 350px;
+    padding: 40px 30px;
+    background: #fff;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    animation: popup 1s ease;
+    z-index: 10;
+
+}
+.card h1{
+    color: #ff4d6d;
+    font-size: 38px;
+    margin-bottom: 15px;
+    animation: glow 2s infinite alternate;
+
+
+}
+.card p{
+    color: #555;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+
+}
+.card button:hover{
+    transform: scale(1.1);
+    background: #e63956;
+
+}
+@keyframes popup{
+    0%{
+        transform: scale(0);
+        opacity: 0;
+    }
+
+}
+@keyframes glow{
+    from{
+        text-shadow: 0 0 10px #ff4d6d;
+
+    }
+    to{
+        text-shadow: 0 0 25px #ff4d6d;
+
+    }
+}
+.balloon{
+    position: absolute;
+    width: 70px;
+    height: 90px;
+    border-radius: 50%;
+    animation: float 6s infinite ease-in-out;
+}
+.balloon::before{
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 80px;
+    background: white;
+    top: 90px;
+    left: 50%;
+
+}
+.balloon1{
+    background: #ff4d6d;
+    left: 10%;
+
+}
+.balloon2{
+    background: #ffd166;
+    top: 10%;
+    animation-delay: 2s;
+}
+.balloon3{
+    background: #06d6a0;
+    right: 15%;
+    animation-delay: 4s;
+
+}
+@keyframes float{
+    0%, 100%{
+        transform: translateY(0);
+
+    }
+    50%{
+        transform: translateY(-40px);
+    }
+}
+
+ /* confetti */
+ .confetti{
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    top: -10px;
+    animation: fall linear infinite;
+
+ }
+ .confetti1{
+    left: 20%;
+    background: #ffd166;
+    animation-duration: 5s;
+
+ }
+ .confetti2{
+    left: 40%;
+    background: #06d6a0;
+    animation-duration: 3s;
+
+ }
+ .confetti3{
+    left: 60%;
+    background: #118ab2;
+    animation-duration: 8s;
+
+ }
+ .confetti4{
+    left: 80%;
+    background: #ef476f;
+    animation-duration: 7s;
+
+ }
+ .confetti5{
+    left: 80px;
+    background: black;
+    animation-duration: 6s;
+
+ }
+ .confetti6{
+    left: 80px;
+    background: red;
+    animation-duration: 4s;
+
+ }
+ 
+ @keyframes fall{
+    0%{
+        transform: translateY(-100vh);
+        rotate: (0deg);
+    }
+    100%{
+        transform: translateY(100vh);
+        rotate: (360deg);
+    }
+ }
+
+
